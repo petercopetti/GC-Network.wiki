@@ -2,4 +2,4 @@
 
 2. As a person, I need to be able to talk to people so that I feel connected to people.
 
-3. 
+3. As an adult I need to be able to upload and view chats and photos with out being connected to wifi.
