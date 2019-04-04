@@ -1,0 +1,1 @@
+![](https://www.google.com/search?q=kenny+the+down+syndrome+tiger&tbm=isch&source=iu&ictx=1&fir=oPHBLLMHCPbbLM%253A%252CaK5uCOX97l8MBM%252C_&vet=1&usg=AI4_-kTXcQe4bG-N25RGTfkGi0OGVV84JA&sa=X&ved=2ahUKEwjj4LfJgbfhAhWf2YMKHXEfBNAQ9QEwAHoECAYQBA#imgrc=oPHBLLMHCPbbLM:)
