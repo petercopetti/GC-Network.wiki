@@ -17,17 +17,16 @@
 
 ## Stand-up meeting
 
-
+A Photo
 
 ## Goals
-
 
 **Peter** 
 - 
           
 - 
 
-**Scott** 
+**Scott**
 -  
 
 - 
