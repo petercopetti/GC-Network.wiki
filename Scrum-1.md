@@ -1,5 +1,13 @@
 # Scrum 1
 
+
+## Scrum Meme of the day
+
+
+![maxresdefault](https://user-images.githubusercontent.com/45665731/55737720-bc255900-59f3-11e9-8b72-1c45897ccad7.jpg)
+
+
+
 ## Attendance
 
 **Peter** - Present
@@ -10,6 +18,8 @@
 ## Stand-up meeting
 
 ![Photo on 2019-04-08 at 11 25 AM #2](https://user-images.githubusercontent.com/45665731/55736637-b3338800-59f1-11e9-8b83-8124ad8f4142.jpg)
+
+
 
 ## Goals
 
@@ -24,6 +34,7 @@
 - Firebase delete the file then re-upload the new file
 
 - Update Json
+
 
 
 ## What We Achieved
