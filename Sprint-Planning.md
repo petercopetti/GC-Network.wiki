@@ -1,9 +1,9 @@
 # Sprint Planning
 
 
-## Scrum meme of the day
+## Scrum Meme of the Day
 
-![r_674943_jVkzR](https://user-images.githubusercontent.com/45665731/55739266-b41ae880-59f6-11e9-937c-760dfddfc05e.jpg)
+![4886200](https://user-images.githubusercontent.com/45665731/55739658-78345300-59f7-11e9-8348-9ea1a460676d.jpg)
 
 
 ## User Stories
