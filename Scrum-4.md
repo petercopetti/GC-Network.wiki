@@ -4,8 +4,7 @@
 ## Scrum Meme of the day
 
 
-![1a3oor](https://user-images.githubusercontent.com/45665731/55737981-305ffc80-59f4-11e9-9066-02cadad553f3.jpg)
-
+![r_674943_jVkzR](https://user-images.githubusercontent.com/45665731/55739266-b41ae880-59f6-11e9-937c-760dfddfc05e.jpg)
 
 
 ## Attendance
