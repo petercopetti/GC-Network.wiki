@@ -4,7 +4,9 @@
 ## Scrum Meme of the day
 
 
-![1a3oor](https://user-images.githubusercontent.com/45665731/55737981-305ffc80-59f4-11e9-9066-02cadad553f3.jpg)
+
+![agile-development-sprint-1-developer-retrospective-ldmarz-sprint-2-agile-37129610](https://user-images.githubusercontent.com/45665731/55739790-c184a280-59f7-11e9-8013-efec57d0bf04.png)
+
 
 
 
