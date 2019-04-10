@@ -21,36 +21,33 @@
 ![Photo on 2019-04-10 at 2 27 PM](https://user-images.githubusercontent.com/45665731/55904429-cc793780-5b9d-11e9-87c7-8acb6832d328.jpg)
 
 
-
 ## Goals
 
 **Peter** 
-- 
+
+- Work on Wiki --> Scrum 2
           
-- 
+- CSS
 
 **Scott**
--  
 
-- 
+-Copy Code  
 
-- 
+- CSS
 
 
 ## What We Achieved
 
 **Peter**  
 
-- 
+- Scrum 2 wiki complete 
 
-- 
+- Upgraded CSS
 
 **Scott**
 
-- 
+- Copied Code 
 
-- 
-
-- 
+- Upgraded CSS
  
           
