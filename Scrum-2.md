@@ -31,7 +31,7 @@
 
 **Scott**
 
--Copy Code  
+- Copy Code  
 
 - CSS
 
