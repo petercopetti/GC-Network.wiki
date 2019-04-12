@@ -42,16 +42,15 @@
 
 **Peter**  
 
-- 
+- Updated Scrum 3 Wiki
 
-- 
+- Improved CSS
 
 **Scott**
 
-- 
+- Completed a user Story
 
-- 
+- Upgraded the Javascript
 
-- 
  
           
