@@ -20,21 +20,22 @@
 
 ## Stand-up meeting
 
-A Photo
+![Photo on 2019-04-12 at 8 41 AM #2](https://user-images.githubusercontent.com/45665731/56038044-ee3e0000-5cfe-11e9-9374-2d2b7ca514da.jpg)
 
 ## Goals
 
 **Peter** 
-- 
+
+- Scrum 3 wiki
           
-- 
+- CSS
 
 **Scott**
--  
+- Complete User story
 
-- 
+- Javascript
 
-- 
+
 
 
 ## What We Achieved
