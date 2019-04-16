@@ -27,9 +27,11 @@
 - Create div?
 
 **Scott**
--  add more colour
+- add more colour
 
 - new table
+
+- Aesthetics
 
 
 
@@ -43,10 +45,9 @@
 
 **Scott**
 
-- 
+- Created Aesthetics with sign in, sign out buttons
 
-- 
+- Added more colour
 
-- 
  
           
