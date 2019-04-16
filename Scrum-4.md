@@ -21,16 +21,16 @@ A Photo
 ## Goals
 
 **Peter** 
-- 
+
+- Update Scrum wiki 4
           
-- 
+- Create div?
 
 **Scott**
--  
+-  add more colour
 
-- 
+- new table
 
-- 
 
 
 ## What We Achieved
