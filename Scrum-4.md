@@ -37,9 +37,9 @@
 
 **Peter**  
 
-- 
+- Completed Scrum 4 Wiki
 
-- 
+- Created a table that looks cool
 
 **Scott**
 
