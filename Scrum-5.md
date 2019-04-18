@@ -17,28 +17,32 @@
 
 ## Stand-up meeting
 
-A Photo
+![Photo on 2019-04-18 at 11 23 AM](https://user-images.githubusercontent.com/45665731/56372158-770bde80-61cc-11e9-820b-b34a5363265d.jpg)
+
+
 
 ## Goals
 
 **Peter** 
-- 
+- Update Scrum 5
           
-- 
+- Create div for tweet area
+
+- Burndown Chart
 
 **Scott**
--  
+-  Create div
 
-- 
+- upgrade nav bar
 
-- 
+
 
 
 ## What We Achieved
 
 **Peter**  
 
-- 
+- Updated Scrum 5
 
 - 
 
