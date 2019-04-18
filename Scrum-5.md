@@ -31,7 +31,7 @@
 - Burndown Chart
 
 **Scott**
--  Create div
+- Create div
 
 - upgrade nav bar
 
@@ -44,14 +44,18 @@
 
 - Updated Scrum 5
 
-- 
+- made burndown chart
 
 **Scott**
 
-- 
+- Made nice navigation bar
 
-- 
+## Blocking issues
 
-- 
+- couldn't create the div we wanted
+
+
+
+
  
           
