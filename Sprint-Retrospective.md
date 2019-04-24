@@ -10,46 +10,7 @@
 
 
 
-## Attendance
+## Burndown Chart
 
-**Peter** - Present
+![Screen Shot 2019-04-24 at 2 35 59 PM](https://user-images.githubusercontent.com/45665731/56684836-8bede380-669e-11e9-8ec9-757a410967b2.png)
 
-**Scott** - Present
-
-
-## Stand-up meeting
-
-A Photo
-
-## Goals
-
-**Peter** 
-- 
-          
-- 
-
-**Scott**
--  
-
-- 
-
-- 
-
-
-## What We Achieved
-
-**Peter**  
-
-- 
-
-- 
-
-**Scott**
-
-- 
-
-- 
-
-- 
- 
-          
