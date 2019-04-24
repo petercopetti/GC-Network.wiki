@@ -22,32 +22,33 @@
 ## Goals
 
 **Peter** 
-- 
+- Scrum 6 wiki
           
-- 
+- Burndown Chart
+
+- Sprint retrospective wiki
 
 **Scott**
--  
+-  Background of table
 
-- 
-
-- 
+- prepare mentally for presentation
 
 
 ## What We Achieved
 
 **Peter**  
 
-- 
+- Did scrum 6 wiki
 
-- 
+- Made a burndown chart
+
+- Completed sprint retrospective wiki
 
 **Scott**
 
-- 
+- Did yoga and meditation to prepare for the presentation
 
 - 
 
-- 
  
           
