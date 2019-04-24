@@ -17,7 +17,7 @@
 
 ## Stand-up meeting
 
-A Photo
+![Photo on 2019-04-24 at 2 22 PM](https://user-images.githubusercontent.com/45665731/56683919-94ddb580-669c-11e9-90ab-3695abc2e930.jpg)
 
 ## Goals
 
