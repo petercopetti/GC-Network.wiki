@@ -48,7 +48,7 @@
 
 - Did yoga and meditation to prepare for the presentation
 
-- 
+- Made background of table white
 
  
           
