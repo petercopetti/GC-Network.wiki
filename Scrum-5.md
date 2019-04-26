@@ -31,7 +31,7 @@
 - Burndown Chart
 
 **Scott**
-- Create div
+- Create a table that will be whit background
 
 - upgrade nav bar
 
@@ -52,7 +52,7 @@
 
 ## Blocking issues
 
-- couldn't create the div we wanted
+- couldn't create the white background we wanted
 
 
 
