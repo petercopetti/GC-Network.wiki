@@ -24,7 +24,7 @@
 
 - Update Scrum wiki 4
           
-- Create div?
+- Create a white background on table?
 
 **Scott**
 - add more colour
@@ -48,6 +48,10 @@
 - Created Aesthetics with sign in, sign out buttons
 
 - Added more colour
+
+## Blocking Issues
+
+- couldn't create a white background on the table
 
  
           
