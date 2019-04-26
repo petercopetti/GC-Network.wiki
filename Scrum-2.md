@@ -27,13 +27,13 @@
 
 - Work on Wiki --> Scrum 2
           
-- CSS
+- Change Background colour
 
 **Scott**
 
 - Copy Code  
 
-- CSS
+- make the table look nice and neat
 
 
 ## What We Achieved
@@ -42,13 +42,13 @@
 
 - Scrum 2 wiki complete 
 
-- Upgraded CSS
+- Changed background colour
 
 **Scott**
 
 - Copied Code 
 
-- Upgraded CSS
+- Upgraded table --> looks nice
  
 ## Burndown Chart
 
