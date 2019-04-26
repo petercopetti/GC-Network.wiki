@@ -50,4 +50,7 @@
 
 - Upgraded CSS
  
+## Burndown Chart
+
+![Screen Shot 2019-04-26 at 8 48 22 AM](https://user-images.githubusercontent.com/45665731/56808783-4e08d080-6800-11e9-8a2a-928823a216bd.png)
           
