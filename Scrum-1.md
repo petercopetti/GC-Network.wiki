@@ -52,5 +52,9 @@
 - Fixed firebase and Json
 
 - Uploaded to Github
+
+## Burndown Chart
+
+![Screen Shot 2019-04-26 at 8 45 10 AM](https://user-images.githubusercontent.com/45665731/56808564-ca4ee400-67ff-11e9-849e-5eff9ab2c2aa.png)
  
           
