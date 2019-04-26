@@ -52,5 +52,8 @@
 
 - Upgraded the Javascript
 
+## Burndown Chart
+
+![Screen Shot 2019-04-26 at 8 48 35 AM](https://user-images.githubusercontent.com/45665731/56808820-6973db80-6800-11e9-81db-011cbd8320c7.png)
  
           
