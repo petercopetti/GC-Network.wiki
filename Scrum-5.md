@@ -54,8 +54,11 @@
 
 - couldn't create the white background we wanted
 
+## Burndown Chart
 
 
+
+![Screen Shot 2019-04-26 at 8 48 41 AM](https://user-images.githubusercontent.com/45665731/56808930-ae980d80-6800-11e9-8e86-f9b0bfd51851.png)
 
  
           
