@@ -28,12 +28,15 @@
 
 - Scrum 3 wiki
           
-- CSS
+- make borders around the tweet section
 
 **Scott**
+
 - Complete User story
 
-- Javascript
+- Make buttons look good
+
+- Make border around tweet section
 
 
 
@@ -44,13 +47,17 @@
 
 - Updated Scrum 3 Wiki
 
-- Improved CSS
+- Made a border around tweet section
 
 **Scott**
 
 - Completed a user Story
 
-- Upgraded the Javascript
+- Buttons look good
+
+## Blocking issue
+
+- Decided that no need for Border around the table because it didn't look good
 
 ## Burndown Chart
 
