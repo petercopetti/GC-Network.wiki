@@ -25,13 +25,13 @@
 
 **Peter** 
 - Update Scrum 5
-          
-- Create div for tweet area
+
+- White background in table
 
 - Burndown Chart
 
 **Scott**
-- Create a table that will be whit background
+- Create a table that will be white background
 
 - upgrade nav bar
 
