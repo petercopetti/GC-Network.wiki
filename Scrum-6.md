@@ -50,5 +50,10 @@
 
 - Made background of table white
 
+## Burndown Chart
+
+![Screen Shot 2019-04-26 at 8 49 18 AM](https://user-images.githubusercontent.com/45665731/56809024-e4d58d00-6800-11e9-86fc-f747f07540cf.png)
+
+
  
           
