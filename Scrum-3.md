@@ -28,7 +28,9 @@
 
 - Scrum 3 wiki
           
-- make borders around the tweet section
+- Make borders around the tweet section
+
+- Make border around tweet section
 
 **Scott**
 
@@ -36,9 +38,9 @@
 
 - Make buttons look good
 
-- Make border around tweet section
+- Add timestamp
 
-
+- Add photos
 
 
 ## What We Achieved
@@ -54,6 +56,10 @@
 - Completed a user Story
 
 - Buttons look good
+
+- Added timestamp
+
+- Added photos
 
 ## Blocking issue
 
