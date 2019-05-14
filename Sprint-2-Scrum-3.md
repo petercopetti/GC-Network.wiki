@@ -20,6 +20,10 @@
 
 - Create a page with just tweets you make
 
+- allow videos to work
+
 ## Blocking issue
 
-- couldn't create a just your tweets page
+- 
+
+## Made an My Tweets page that shows only your tweets
