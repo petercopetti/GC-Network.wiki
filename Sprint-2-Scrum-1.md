@@ -24,5 +24,5 @@
 
 ## What we completed
 
-- 
+ - Created a function that switches pages
 
