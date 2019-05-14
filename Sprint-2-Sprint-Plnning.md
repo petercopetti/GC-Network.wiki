@@ -10,7 +10,7 @@
 
 1. As an active member of my community I want to be able to post videos so I can show my followers what I am doing.
 
-2. As a person who values privacy, I want to be able to control who is allowed in my group chats so there are no hackers or stalkers in my group chats.
+2. As an independent individual, I want to be able to see tweets that I make and submit so that I can see if I am tweeting too much.
 
 3. As a competitive teenager, I want to see how many likes I get on my posts so I can compare them with my friends.
 
