@@ -18,8 +18,14 @@
 
 ## Goals
 
-- Create a page with just tweets you make
+- Add videos to our tweets
+
+- Update wiki's
+
+- Share Mr.Hoel on Wiki
+
+- Update Read Me File
 
 ## Blocking issue
 
-- couldn't create a just your tweets page
+- 
