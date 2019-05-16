@@ -24,6 +24,8 @@
 
 ## Blocking issue
 
-- 
+- Couldn't get videos to work
 
-## Made an My Tweets page that shows only your tweets
+## What We Achieved
+
+Made a My Tweets page that shows only your tweets
