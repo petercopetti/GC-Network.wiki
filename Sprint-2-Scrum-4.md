@@ -39,5 +39,7 @@
 
 - Updated read me file
 
-- shared MrCreated a refer a friend page Hoel on Github
+- shared Mr Hoel on Github
+
+- Created a refer a friend page
 
