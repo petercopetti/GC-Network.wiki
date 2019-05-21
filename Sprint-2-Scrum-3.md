@@ -12,7 +12,7 @@
 
 ## Scrum Meeting 
 
-![Photo on 2019-05-06 at 2 11 PM](https://user-images.githubusercontent.com/45665731/57246354-14f40b80-700b-11e9-9699-54e322dab224.jpg)
+![Photo on 2019-05-21 at 8 36 AM](https://user-images.githubusercontent.com/45665731/58096757-c8c8cf80-7ba3-11e9-8cae-55a627998ed0.jpg)
 
 
 
