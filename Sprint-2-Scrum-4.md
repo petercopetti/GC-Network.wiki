@@ -4,7 +4,6 @@
 
 - Scott: Present 
 
-## Scrum Meme of the Day
 
 
 
@@ -31,7 +30,14 @@
 
 ## Blocking issue
 
-- 
+- Couldn't create videos
 
 
 ## What We Achieved
+
+- Updated wiki
+
+- Updated read me file
+
+- shared MrCreated a refer a friend page Hoel on Github
+
