@@ -13,8 +13,15 @@
 
 ## Goals
 
-- Create a page with just tweets you make
+- Get videos working
+
+- Update the Wiki's
+
+- Get Like counter working
 
 ## Blocking issue
 
-- couldn't create a just your tweets page
+
+## What We Achieved 
+
+- Updated Wiki's
