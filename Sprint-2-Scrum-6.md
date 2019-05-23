@@ -4,7 +4,6 @@
 
 - Scott: Present 
 
-## Scrum Meme of the Day
 
 
 
@@ -12,7 +11,7 @@
 
 ## Scrum Meeting 
 
-![Photo on 2019-05-06 at 2 11 PM](https://user-images.githubusercontent.com/45665731/57246354-14f40b80-700b-11e9-9699-54e322dab224.jpg)
+![Photo on 2019-05-23 at 1 53 PM](https://user-images.githubusercontent.com/45665731/58275805-eba1e200-7d63-11e9-935c-4dc8f66abaf0.jpg)
 
 
 
