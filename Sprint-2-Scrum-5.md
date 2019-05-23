@@ -21,6 +21,10 @@
 
 ## Blocking issue
 
+- Likes starting to work but need to improve system
+
+- Still, haven't got videos
+
 
 ## What We Achieved 
 
