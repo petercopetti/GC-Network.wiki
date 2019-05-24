@@ -17,8 +17,22 @@
 
 ## Goals
 
-- Create a page with just tweets you make
+- Fix buttons make them look pretty
+
+- Make likes so you get likes from whole Group Chat
+
+- Add dislikes
+
+- GET VIDEOS!!!
 
 ## Blocking issue
 
-- couldn't create a just your tweets page
+- Vidoes
+
+## What We Achieved
+
+- Made nice buttons
+
+- Got the Likes we want 
+
+- Added dislikes
